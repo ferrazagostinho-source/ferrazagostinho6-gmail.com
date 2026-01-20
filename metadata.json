@@ -1,0 +1,8 @@
+{
+  "name": "OmniNote AI",
+  "description": "A world-class meeting workspace that integrates notes, multimedia attachments, Excel analysis, and Google Drive sync, powered by Gemini 3 Intelligence.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
